@@ -31,6 +31,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+      - name: Donation check classifier tests
+        run: node --test scripts/classify-donation-response.test.cjs
       - name: Home page present
         run: |
           if [ ! -s index.html ]; then
